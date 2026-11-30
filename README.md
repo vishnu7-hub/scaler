@@ -49,6 +49,18 @@ The browser stores only the selected language preference in localStorage. Access
 
 Requirements: Node.js 18+ and Python 3.10+.
 
+### Run with Docker
+
+Requirements: Docker Desktop (or Docker Engine) with the Compose plugin.
+
+From the repository root, run:
+
+```sh
+docker compose up --build
+```
+
+Open `http://localhost:5173`. The frontend proxies API requests to the backend container. The API is also available at `http://localhost:8000/api/docs`. To stop the app, press `Ctrl+C`; run `docker compose down` to remove the containers. The app uses demonstration mode by default. To enable an AI provider, set `AI_PROVIDER` and its API key in the shell or a root `.env` file before starting Compose.
+
 ### Frontend
 
 ```sh

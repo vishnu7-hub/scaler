@@ -1,5 +1,5 @@
 import{selectedLanguage}from'../config/languages.js';
-const base=import.meta.env?.VITE_API_BASE_URL||'http://127.0.0.1:8000';
+const base=import.meta.env?.VITE_API_BASE_URL??'http://127.0.0.1:8000';
 
 export async function askAssistant(message, language, history=[], detectedCode=language.code, preferredResponseLanguage=detectedCode) {
  try {
